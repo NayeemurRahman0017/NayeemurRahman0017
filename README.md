@@ -185,6 +185,6 @@ BazarDor is a market price tracking platform designed to help people explore and
 
 <div align="center">
 
-### 💚 Keep Learning • Keep Building • Keep Growing
+###  Keep Learning • Keep Building • Keep Growing
 
 </div>
